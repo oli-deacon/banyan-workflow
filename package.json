@@ -15,7 +15,7 @@
     "backfill:stop-conditions": "tsx scripts/backfill-stop-conditions.ts"
   },
   "dependencies": {
-    "mongodb": "^7.7.0",
+    "mongodb": "^7.9.0",
     "next": "16.4.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
